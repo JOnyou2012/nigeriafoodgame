@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Ofada Rice</title>
+  <desc id="desc">Illustrated bowl of ofada rice with pepper stew.</desc>
+  <rect width="1200" height="900" fill="#f6d7a0"/>
+  <circle cx="1020" cy="130" r="110" fill="#f0b85f" opacity="0.5"/>
+  <circle cx="180" cy="740" r="180" fill="#c05a34" opacity="0.18"/>
+  <ellipse cx="600" cy="520" rx="320" ry="190" fill="#f8f1e5"/>
+  <ellipse cx="600" cy="540" rx="270" ry="145" fill="#cfd4c8"/>
+  <g fill="#8e8a6b">
+    <circle cx="480" cy="500" r="55"/>
+    <circle cx="555" cy="465" r="60"/>
+    <circle cx="645" cy="470" r="58"/>
+    <circle cx="720" cy="510" r="52"/>
+    <circle cx="535" cy="560" r="50"/>
+    <circle cx="635" cy="565" r="50"/>
+  </g>
+  <path d="M430 540c40-90 120-140 180-140s145 51 163 140c-59 38-113 55-174 55-62 0-118-16-169-55Z" fill="#a93f28"/>
+  <path d="M450 505c40-58 97-90 149-90s108 32 139 90c-43 20-88 29-141 29-55 0-102-9-147-29Z" fill="#d86b3c" opacity="0.86"/>
+  <text x="90" y="140" fill="#214f44" font-family="Fraunces, Georgia, serif" font-size="86" font-weight="700">Ofada Rice</text>
+  <text x="92" y="202" fill="#6a5d53" font-family="Manrope, sans-serif" font-size="34">Demo food card for the external quiz config.</text>
+</svg>

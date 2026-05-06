@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Quiz Summary</title>
+  <desc id="desc">Decorative summary card shown when the quiz is complete.</desc>
+  <rect width="1200" height="900" fill="#ecd7b0"/>
+  <circle cx="950" cy="200" r="180" fill="#d58d2a" opacity="0.2"/>
+  <circle cx="200" cy="740" r="220" fill="#214f44" opacity="0.16"/>
+  <rect x="215" y="180" width="770" height="540" rx="54" fill="#fff8ee" opacity="0.9"/>
+  <text x="600" y="320" fill="#214f44" font-family="Fraunces, Georgia, serif" font-size="104" font-weight="700" text-anchor="middle">Quiz Complete</text>
+  <text x="600" y="402" fill="#6a5d53" font-family="Manrope, sans-serif" font-size="40" text-anchor="middle">The server has scored every round from external region config.</text>
+  <g fill="#b6452c">
+    <circle cx="420" cy="520" r="22"/>
+    <circle cx="500" cy="560" r="22"/>
+    <circle cx="580" cy="520" r="22"/>
+    <circle cx="660" cy="560" r="22"/>
+    <circle cx="740" cy="520" r="22"/>
+  </g>
+  <text x="600" y="660" fill="#214f44" font-family="Manrope, sans-serif" font-size="34" text-anchor="middle">Restart to replay the same configured quiz set.</text>
+</svg>

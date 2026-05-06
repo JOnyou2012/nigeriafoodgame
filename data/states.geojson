@@ -1,0 +1,138 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "lagos",
+        "name": "Lagos"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [2.70, 6.20],
+            [4.20, 6.20],
+            [4.20, 6.75],
+            [2.70, 6.75],
+            [2.70, 6.20]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "ogun",
+        "name": "Ogun"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [2.55, 6.43],
+            [4.95, 6.43],
+            [4.95, 7.35],
+            [2.55, 7.35],
+            [2.55, 6.43]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "oyo",
+        "name": "Oyo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [2.70, 7.10],
+            [4.95, 7.10],
+            [4.95, 9.10],
+            [2.70, 9.10],
+            [2.70, 7.10]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "kano",
+        "name": "Kano"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [7.30, 10.30],
+            [9.95, 10.30],
+            [9.95, 12.35],
+            [7.30, 12.35],
+            [7.30, 10.30]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "bauchi",
+        "name": "Bauchi"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [8.00, 9.20],
+            [10.70, 9.20],
+            [10.70, 11.80],
+            [8.00, 11.80],
+            [8.00, 9.20]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "borno",
+        "name": "Borno"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [11.50, 10.70],
+            [14.50, 10.70],
+            [14.50, 13.70],
+            [11.50, 13.70],
+            [11.50, 10.70]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "rivers",
+        "name": "Rivers"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [6.45, 4.15],
+            [7.75, 4.15],
+            [7.75, 5.45],
+            [6.45, 5.45],
+            [6.45, 4.15]
+          ]
+        ]
+      }
+    }
+  ]
+}

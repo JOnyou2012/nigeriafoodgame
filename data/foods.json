@@ -1,0 +1,58 @@
+[
+  {
+    "id": "suya",
+    "title": "Suya",
+    "prompt": "Place your guess where this street-food classic is most strongly rooted.",
+    "image_path": "images/suya-with-pepper-sauce.jpg",
+    "accepted_states": ["kano"]
+  },
+  {
+    "id": "akara",
+    "title": "Akara",
+    "prompt": "Pin the region associated with this bean-fritter breakfast and street-food staple.",
+    "image_path": "images/akara-with-pepper.jpg",
+    "accepted_states": ["lagos", "ogun", "oyo"]
+  },
+  {
+    "id": "puff-puff",
+    "title": "Puff-Puff",
+    "prompt": "Drop a pin where this fried dough snack is strongly represented in the quiz set.",
+    "image_path": "images/puff-puff.jpg",
+    "accepted_states": ["lagos", "rivers"]
+  },
+  {
+    "id": "kilishi",
+    "title": "Kilishi",
+    "prompt": "Guess the northern state linked to this dried, spiced meat snack in the current quiz mapping.",
+    "image_path": "images/kilishi.jpg",
+    "accepted_states": ["borno"]
+  },
+  {
+    "id": "masa",
+    "title": "Masa",
+    "prompt": "Place your guess on the state mapped to this rice-cake street food round.",
+    "image_path": "images/masa.jpg",
+    "accepted_states": ["bauchi"]
+  },
+  {
+    "id": "roasted-corn",
+    "title": "Roasted Corn (Agbado)",
+    "prompt": "Pin the southwestern state configured for this roasted-corn street-food round.",
+    "image_path": "images/roasted-corn.jpg",
+    "accepted_states": ["lagos", "ogun"]
+  },
+  {
+    "id": "moin-moin",
+    "title": "Moin Moin",
+    "prompt": "Guess the region behind this bean-pudding street-food round.",
+    "image_path": "images/moin-moin.jpg",
+    "accepted_states": ["lagos", "ogun", "oyo"]
+  },
+  {
+    "id": "boli-and-fish",
+    "title": "Boli & Fish",
+    "prompt": "Pin the state most associated with this riverside grill staple.",
+    "image_path": "images/boli-and-fish.jpg",
+    "accepted_states": ["rivers"]
+  }
+]

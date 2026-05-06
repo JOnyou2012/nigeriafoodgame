@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Boli and Fish</title>
+  <desc id="desc">Illustrated boli and fish served on a warm platter.</desc>
+  <rect width="1200" height="900" fill="#f1ddb5"/>
+  <ellipse cx="600" cy="520" rx="360" ry="210" fill="#f7f0e5"/>
+  <ellipse cx="600" cy="540" rx="310" ry="160" fill="#efe5d0"/>
+  <path d="M470 420c48 0 98 39 122 96 23 55 19 119-9 157-16 20-40 31-64 31-49 0-93-44-116-106-24-66-19-131 13-160 14-12 33-18 54-18Z" fill="#573d2a"/>
+  <path d="M540 435c84-34 168-18 252 28 41 23 78 54 109 87-54 25-120 34-188 30-102-6-190-45-253-102 23-18 50-32 80-43Z" fill="#b45132"/>
+  <path d="M667 470c51 1 109 20 171 58-47 15-100 19-149 13-43-5-88-18-129-41 33-22 68-31 107-30Z" fill="#cf7444" opacity="0.85"/>
+  <rect x="330" y="380" width="88" height="280" rx="30" fill="#8a6b2d" transform="rotate(-16 330 380)"/>
+  <rect x="390" y="360" width="92" height="310" rx="30" fill="#9c7a33" transform="rotate(-13 390 360)"/>
+  <rect x="450" y="382" width="88" height="270" rx="30" fill="#7f5b28" transform="rotate(-10 450 382)"/>
+  <text x="90" y="140" fill="#214f44" font-family="Fraunces, Georgia, serif" font-size="80" font-weight="700">Boli &amp; Fish</text>
+  <text x="92" y="200" fill="#6a5d53" font-family="Manrope, sans-serif" font-size="34">Starter demo artwork for a Rivers-associated round.</text>
+</svg>
