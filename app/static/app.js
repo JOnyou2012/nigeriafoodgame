@@ -33,7 +33,8 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 function wireActions() {
   submitButton.addEventListener("click", submitGuess);
-  nextButton.addEventListener("click", loadRound);
+  nextButton.addEventListener("click", () => loadRound().catch(error => renderError(error.message)));
+  document.getElementById("restartButton").addEventListener("click", () => startQuiz().catch(error => renderError(error.message)));
 }
 
 function setupMap() {
@@ -124,7 +125,9 @@ async function submitGuess() {
     scoreLabel.textContent = String(payload.total_points);
     renderResult(payload);
     paintAcceptedStates(payload.accepted_state_ids);
-    nextButton.hidden = payload.quiz_complete;
+    appState.currentRound = null;
+    nextButton.hidden = false;
+    nextButton.textContent = payload.quiz_complete ? "See your results →" : "Next dish →";
   } catch (error) {
     submitButton.disabled = false;
     renderError(error.message);
@@ -151,6 +154,7 @@ function clearMarker() {
 function resetRoundUi() {
   submitButton.disabled = true;
   nextButton.hidden = true;
+  nextButton.textContent = "Next dish →";
   clearStateOverlay();
 }
 
@@ -219,7 +223,7 @@ function renderResult(payload) {
 function renderSummary(summary) {
   roundLabel.textContent = `${summary.total_rounds} / ${summary.total_rounds}`;
   foodTitle.textContent = "Quiz complete";
-  foodPrompt.textContent = "Review the run, then reload the page to play again.";
+  foodPrompt.textContent = "Review your journey, then start a fresh game.";
   submitButton.disabled = true;
   nextButton.hidden = true;
 
@@ -246,12 +250,15 @@ function renderSummary(summary) {
         .join("")}
     </ol>
   `;
-  selectionLabel.textContent = "Quiz complete. Reload the page to play again.";
+  selectionLabel.textContent = "Quiz complete. Use “Start a fresh game” to explore again.";
   clearStateOverlay();
 }
 
 function renderError(message) {
-  resultBody.innerHTML = `<p><strong>Unable to continue.</strong> ${message}</p>`;
+  resultBody.replaceChildren();
+  const error = document.createElement("p");
+  error.textContent = `Unable to continue. ${message}`;
+  resultBody.append(error);
 }
 
 async function fetchJson(url, options = {}) {

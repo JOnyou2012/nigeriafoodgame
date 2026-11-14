@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-tasteofplace",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-11-14",
+  "assets": {"directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"]},
+  "durable_objects": {"bindings": [{"name": "QUIZ_SESSIONS", "class_name": "QuizSession"}]},
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["QuizSession"]}],
+  "routes": [{"pattern": "tasteofplace.polqrized.com", "custom_domain": true}],
+  "build": {"command": "python cloudflare/build.py"}
+}

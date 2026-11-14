@@ -3,10 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nigerian Food GeoPin Quiz</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <title>A Taste of Place — Follow your curiosity. Find your flavour.</title>
+  <meta name="description" content="Discover Nigerian food through an eight-round map game. Explore each dish and pin the region it calls home.">
   <link
     rel="stylesheet"
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -16,8 +14,10 @@
   <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body>
+  <header class="taste-header"><a class="taste-brand" href="/">✳ A Taste of Place</a><span>NIGERIA / A FOOD FIELD GUIDE</span><a href="https://main.polqrized.com/#project-food">By Jonathan You ↗</a></header>
   <main class="shell">
-    <section class="card status-bar">
+    <section class="taste-intro"><div><p class="eyebrow">GOOD FOOD HAS A STORY.</p><h1>Follow your curiosity.<br><em>Find your flavour.</em></h1></div><div><p>Eight dishes. A map of Nigeria. Drop a pin where you think each dish belongs.</p><details class="how-to"><summary>How to play <span aria-hidden="true">＋</span></summary><p>Click the map to place or move your pin. You can also pan the map and submit its centre. A correct region earns 500 bonus points; proximity adds up to 500 more. The highlighted demo regions are simplified quiz areas, not official state boundaries.</p></details></div></section>
+    <section class="card status-bar" aria-label="Quiz progress">
       <div>
         <span class="label">Round</span>
         <strong id="roundLabel">-</strong>
@@ -26,6 +26,7 @@
         <span class="label">Score</span>
         <strong id="scoreLabel">0</strong>
       </div>
+      <button id="restartButton" type="button" class="restart-button">Start a fresh game ↻</button>
     </section>
 
     <section class="content-grid">
@@ -34,14 +35,14 @@
           <img id="foodImage" alt="Quiz food" />
         </div>
         <div class="food-copy">
-          <p class="eyebrow">Round Prompt</p>
+          <p class="eyebrow">ON THE MENU</p>
           <h2 id="foodTitle">Loading...</h2>
           <p id="foodPrompt">Fetching the next plate.</p>
         </div>
       </section>
 
       <section class="card map-card">
-        <div id="map"></div>
+        <div class="map-heading"><span>PUT IT ON THE MAP</span><span aria-hidden="true">↗</span></div><div id="map" aria-label="Nigeria map — click to place a guess"></div>
         <div class="map-actions">
           <p id="selectionLabel">Click the map to place your pin.</p>
           <div class="button-row">
@@ -52,12 +53,13 @@
       </section>
     </section>
 
-    <section class="card result-card" id="resultCard">
+    <section class="card result-card" id="resultCard" aria-live="polite">
       <p class="eyebrow">Round Result</p>
       <div id="resultBody">
         <p class="muted">Your result will appear here after you submit a guess.</p>
       </div>
     </section>
+    <footer class="taste-footer"><span>A small journey through food and place.</span><a href="/ASSET_ATTRIBUTION.md">Photo credits ↗</a></footer>
   </main>
 
   <script
